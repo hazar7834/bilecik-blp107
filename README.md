@@ -2,6 +2,7 @@
 This repo is for my basics of web design course.
 
 ## Assignments
+- [Download ZIP](./https://github.com/hazar7834/bilecik-blp107/archive/refs/heads/main.zip)
 - [Week 2 - Words](./Week2Words.html)
 - [Week 2 - HTML tags](./Week2HTMLTags.html)
 - [Week 3 - Internal link](./Week3InternalLink.html)
